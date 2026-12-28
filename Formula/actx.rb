@@ -1,8 +1,8 @@
 class Actx < Formula
   desc "Personal CLI context-compressor for AI agents"
   homepage "https://github.com/ampersante/actx"
-  url "https://github.com/ampersante/actx/archive/refs/tags/v2.22.0.tar.gz"
-  sha256 "ecef55c6b60c705fb15ae3aae756df6a5a74ec00bb28518b84f1e1f4b16ffde5"
+  url "https://github.com/ampersante/actx/archive/refs/tags/v2.22.1.tar.gz"
+  sha256 "b5df26cce63a290595edfbb2a2c5482a13778d8a90b1a13372be309ef9803a33"
   license "MIT"
   depends_on "python@3.14"
 
